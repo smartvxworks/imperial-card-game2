@@ -92,18 +92,17 @@ npm run dev
 # 访问 http://localhost:3000
 
 构建阶段
-bash
-
 # 构建生产版本
 npm run build
 # 生成 dist/ 目录
 
 部署阶段
-bash
-
 # 部署到 GitHub Pages
 npm run deploy
 # 自动构建并发布到 gh-pages 分支
+
+页面访问：https://smartvxworks.github.io/imperial-card-game2/
+<img width="1211" height="988" alt="image" src="https://github.com/user-attachments/assets/86785872-4e22-4df5-91e7-4e8d8f6fdc6a" />
 
 技术栈说明
 
