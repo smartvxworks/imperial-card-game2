@@ -1,5 +1,3 @@
-# imperial-card-game2
-
 # 皇帝妃子翻牌游戏
 
 一个基于 Webpack 构建的皇帝妃子主题翻牌记忆游戏。
